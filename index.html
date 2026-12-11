@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BuildQuant Consultants provides professional construction estimation, BOQ, quantity surveying, CPWD rate analysis and billing services. Based in Zirakpur, serving Chandigarh, Mohali and Panchkula, with remote support across India.">
+  <meta name="theme-color" content="#101d35">
+  <title>BuildQuant Consultants | Construction Estimation & BOQ</title>
+  <style>
+    :root{--navy:#101d35;--navy2:#172945;--gold:#c7a45b;--ink:#1c2738;--muted:#657187;--paper:#f6f7fa;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1140px,92%);margin:auto}
+    header{background:rgba(16,29,53,.97);color:#fff;position:sticky;top:0;z-index:10;border-bottom:1px solid rgba(255,255,255,.1)}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:1px}
+    .mark{width:42px;height:42px;border:2px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-weight:800;font-size:18px}
+    .brand small{display:block;font-size:10px;letter-spacing:1.5px;color:#d7dce5;font-weight:500}
+    nav{display:flex;gap:24px;align-items:center;font-size:13px;color:#e7ebf2}nav a:hover{color:var(--gold)}
+    .btn{display:inline-block;background:var(--gold);color:#101d35;padding:13px 21px;border-radius:3px;font-weight:700;font-size:13px;letter-spacing:.2px}
+    .btn.outline{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+    .hero{background:linear-gradient(115deg,rgba(12,25,47,.97),rgba(20,43,72,.91)),radial-gradient(circle at 85% 25%,#4b5870,transparent 35%);color:#fff;padding:105px 0 100px}
+    .eyebrow{color:var(--gold);font-size:12px;font-weight:700;letter-spacing:2.3px;text-transform:uppercase}
+    h1{font-size:clamp(38px,5.5vw,64px);line-height:1.1;margin:18px 0 20px;max-width:800px;letter-spacing:-1.5px}
+    .hero p{font-size:18px;color:#d8dfeb;max-width:690px;margin:0 0 30px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}
+    .hero-note{margin-top:48px;padding-top:22px;border-top:1px solid rgba(255,255,255,.18);display:flex;gap:35px;flex-wrap:wrap;color:#dce3ee;font-size:13px}
+    section{padding:82px 0}.section-head{max-width:720px;margin-bottom:38px}.section-head h2{font-size:clamp(28px,3vw,40px);line-height:1.2;color:var(--navy);margin:10px 0 14px}.section-head p{color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{background:#fff;border:1px solid #e7eaf0;padding:25px;min-height:195px;transition:.2s}.service:hover{transform:translateY(-3px);border-color:var(--gold);box-shadow:0 12px 28px rgba(16,29,53,.07)}
+    .num{color:var(--gold);font-weight:800;font-size:12px;letter-spacing:1px}.service h3{color:var(--navy);font-size:18px;margin:13px 0 8px}.service p{color:var(--muted);font-size:14px;margin:0}
+    .soft{background:var(--paper)}.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center}
+    .about-copy h2{font-size:38px;line-height:1.2;color:var(--navy);margin:12px 0 18px}.about-copy p{color:var(--muted)}
+    .principles{background:var(--navy);color:#fff;padding:30px}.principles h3{color:var(--gold);margin:0 0 18px}.principles ul{padding-left:20px;margin:0}.principles li{margin:11px 0;color:#e0e6ef}
+    .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.step{border-top:2px solid var(--gold);padding:18px 12px 0}.step b{color:var(--navy);display:block;margin-bottom:7px}.step span{font-size:13px;color:var(--muted)}
+    .band{background:var(--navy);color:#fff;padding:62px 0}.band-inner{display:flex;justify-content:space-between;align-items:center;gap:25px}.band h2{font-size:30px;margin:0 0 8px}.band p{color:#d7dfeb;margin:0}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px}.contact-card{background:var(--paper);padding:28px}.contact-card h3{color:var(--navy);margin-top:0}.contact-line{margin:16px 0;color:var(--muted)}.contact-line strong{display:block;color:var(--navy);font-size:12px;letter-spacing:1px;text-transform:uppercase}
+    footer{background:#0b1528;color:#cbd3df;padding:27px 0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){nav{display:none}.grid{grid-template-columns:repeat(2,1fr)}.about-grid,.contact-grid{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}.band-inner{align-items:flex-start;flex-direction:column}.hero{padding:78px 0}}
+    @media(max-width:520px){.grid{grid-template-columns:1fr}.hero-note{gap:13px;flex-direction:column}.steps{grid-template-columns:1fr 1fr}section{padding:62px 0}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home"><span class="mark">BQ</span><span>BUILDQUANT<small>CONSULTANTS</small></span></a>
+    <nav><a href="#about">About</a><a href="#services">Services</a><a href="#process">Our Process</a><a href="#contact">Contact</a></nav>
+    <a class="btn" href="#contact">Discuss a Project</a>
+  </div>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Construction Estimation & Quantity Surveying</div>
+      <h1>Accuracy in Every Quantity.<br>Confidence in Every Estimate.</h1>
+      <p>Complete estimation solutions for construction projects — from detailed quantity take-offs and BOQs to rate analysis, billing and tender documentation.</p>
+      <div class="hero-actions"><a class="btn" href="#services">Explore Our Services</a><a class="btn outline" href="#contact">Request an Estimate</a></div>
+      <div class="hero-note"><span>✓ Civil & MEP Estimation</span><span>✓ BOQ & Quantity Take-Off</span><span>✓ CPWD Rate Analysis & Billing</span><span>✓ Remote Project Support Across India</span></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="about-copy">
+        <div class="eyebrow">About BuildQuant</div>
+        <h2>Practical estimation support for better project decisions.</h2>
+        <p>BuildQuant Consultants is a construction estimation and quantity surveying consultancy supporting contractors, builders, consultants and project teams with organised, detailed and technically focused estimation services.</p>
+        <p>We assist with quantity calculations, BOQ preparation, cost estimation, CPWD rate analysis, running and final bill documentation, and tender-related work. Our approach is built around clarity, coordination and dependable project documentation.</p>
+      </div>
+      <div class="principles">
+        <h3>Why Work With Us</h3>
+        <ul>
+          <li>Multi-disciplinary estimation support</li>
+          <li>Structured BOQ and quantity documentation</li>
+          <li>CPWD DSR-based rate analysis support</li>
+          <li>Support for contractors and project teams</li>
+          <li>Remote coordination and site visits when required</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="soft" id="services">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">What We Do</div><h2>Our Estimation Services</h2><p>Focused support across major construction disciplines, tailored to your drawings, specifications, BOQ requirements and project documentation.</p></div>
+      <div class="grid">
+        <article class="service"><div class="num">01 / CIVIL</div><h3>Civil Estimation & BOQ</h3><p>Detailed quantity take-offs, item-wise BOQs and construction cost estimates for civil works.</p></article>
+        <article class="service"><div class="num">02 / QUANTITY SURVEYING</div><h3>Quantity Take-Off</h3><p>Measurement and quantity calculations from architectural, structural and service drawings.</p></article>
+        <article class="service"><div class="num">03 / CPWD</div><h3>CPWD Rate Analysis & Billing</h3><p>Rate analysis, CPWD ERP billing assistance, running account bills and final bill preparation.</p></article>
+        <article class="service"><div class="num">04 / ELECTRICAL</div><h3>Electrical Estimation</h3><p>Electrical quantity estimation and BOQ preparation based on project drawings and specifications.</p></article>
+        <article class="service"><div class="num">05 / HVAC</div><h3>HVAC Estimation</h3><p>Quantity take-offs and cost estimation for HVAC systems and associated works.</p></article>
+        <article class="service"><div class="num">06 / FIRE & SAFETY</div><h3>Fire Fighting & Fire Alarm</h3><p>Estimation and BOQ support for fire protection and fire alarm system works.</p></article>
+        <article class="service"><div class="num">07 / PHE</div><h3>PHE & Plumbing</h3><p>Estimation for plumbing, water supply, drainage and related public health engineering works.</p></article>
+        <article class="service"><div class="num">08 / STRUCTURAL</div><h3>Structural Steel Estimation</h3><p>Steel quantity calculations and estimation support for structural steel components.</p></article>
+        <article class="service"><div class="num">09 / TENDERING</div><h3>Architectural & Tender Documentation</h3><p>Architectural estimation support, tender BOQs and organised bid documentation.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">How We Work</div><h2>A clear process from drawings to deliverables.</h2><p>We keep the workflow straightforward so project requirements, assumptions and outputs remain clear.</p></div>
+      <div class="steps">
+        <div class="step"><b>01. Discuss</b><span>Understand project scope, deliverables and timelines.</span></div>
+        <div class="step"><b>02. Review</b><span>Review drawings, specifications and available documents.</span></div>
+        <div class="step"><b>03. Measure</b><span>Carry out quantity take-offs and measurement checks.</span></div>
+        <div class="step"><b>04. Prepare</b><span>Develop estimates, BOQs, rate analysis or billing documents.</span></div>
+        <div class="step"><b>05. Submit</b><span>Share organised deliverables for review and coordination.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="band">
+    <div class="wrap band-inner"><div><h2>Have drawings or a project to estimate?</h2><p>Share your project requirements and we’ll discuss the right estimation support.</p></div><a class="btn" href="#contact">Get in Touch</a></div>
+  </div>
+
+  <section class="soft" id="contact">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Contact Us</div><h2>Let’s discuss your project.</h2><p>Based in Zirakpur, Punjab. Serving Zirakpur, Chandigarh, Mohali, Panchkula and surrounding areas, with remote estimation support across India.</p></div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>BuildQuant Consultants</h3>
+          <div class="contact-line"><strong>Business Location</strong>Zirakpur, Punjab, India</div>
+          <div class="contact-line"><strong>Service Areas</strong>Zirakpur · Chandigarh · Mohali · Panchkula · Remote across India</div>
+          <div class="contact-line"><strong>Phone / WhatsApp</strong>+91 78883 74712</div>
+          <div class="contact-line"><strong>Email</strong>buildquant.co@gmail.com</div>
+        </div>
+        <div class="contact-card">
+          <h3>For a quotation, please share</h3>
+          <div class="contact-line">• Project type and location</div>
+          <div class="contact-line">• Required service (BOQ, estimation, billing, etc.)</div>
+          <div class="contact-line">• Drawings and specifications, if available</div>
+          <div class="contact-line">• Expected submission timeline</div>
+          <p style="color:#657187;font-size:13px">For project enquiries, call or WhatsApp +91 78883 74712, or email buildquant.co@gmail.com.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap foot"><span>© <span id="year">2026</span> BuildQuant Consultants. All rights reserved.</span><span>Complete Estimation Solutions for Construction Projects</span></div></footer>
+</body>
+</html>
